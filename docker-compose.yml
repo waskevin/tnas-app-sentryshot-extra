@@ -1,0 +1,9 @@
+services:
+  app:
+    image: codeberg.org/sentryshot/sentryshot:v0.3.11
+    ports:
+      - "2020"
+    volumes:
+      - ./app-config:/app/configs
+      - ./app-storage:/app/storage
+    restart: unless-stopped

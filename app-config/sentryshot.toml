@@ -1,0 +1,10 @@
+port = 2020
+storage_dir = "/app/storage"
+config_dir = "/app/configs"
+plugin_dir = "/app/plugins"
+max_disk_usage = 1
+debug_log_stdout = false
+
+[[plugin]]
+name = "auth_none"
+enable = true
