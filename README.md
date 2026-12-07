@@ -10,3 +10,6 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - ARM64 screenshot: `precheck-screenshots/extra100/sentryshot/arm64/runtime-fixed.png`
 - The package includes an explicit `auth_none` plugin and persists recordings under `app-storage`; this is an offline test configuration only and still requires the normal security review before submission.
 - Submission status: offline_only_not_submitted
+- Feedback: please open a GitHub Issue with the app version, architecture, logs, and reproduction steps.
+- App IDs: `sentryshot-extra-tnas`, `sentryshot-extra-tnas-arm64`
+- Package version: `1.0.0`
